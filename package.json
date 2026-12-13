@@ -1,0 +1,17 @@
+{
+  "name": "90mais3-camisas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fotos das camisas + script de migração para o Vercel Blob",
+  "scripts": {
+    "simular": "node migrar-para-blob.mjs --simular",
+    "migrar": "node migrar-para-blob.mjs",
+    "migrar:aplicar": "node migrar-para-blob.mjs --aplicar"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.0",
+    "@vercel/blob": "^2.9.0"
+  },
+  "engines": { "node": ">=20.12" }
+}
