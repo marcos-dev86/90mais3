@@ -417,29 +417,7 @@ document.addEventListener("DOMContentLoaded", function () {
     document.getElementById('ticket-secreto')?.addEventListener('keydown', e => {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); resgatarTicket(); }
     });
-
-    setTimeout(() => {
-        exibirProvaSocial();
-        setInterval(exibirProvaSocial, 270000);
-    }, 270000);
 });
-
-const nomes    = ["Lucas","Marcos","Matheus","Rafael","Felipe","Thiago","Pedro","Gabriel","Mariana","Ana"];
-const locais   = ["do Bela Vista","da Vila Rio Branco","da Chapadinha","de São Miguel Arcanjo","de Angatuba","de Tatuí"];
-const produtos = ["o Kit do Brasil 2026","uma camisa do Flamengo","uma camisa do Real Madrid","uma camisa do Corinthians","uma camisa do Barcelona","uma camisa do Barcelona retro","uma camisa do PSG","o kit Brasil + Palmeiras"];
-
-function exibirProvaSocial() {
-    const nome    = nomes[Math.floor(Math.random() * nomes.length)];
-    const local   = locais[Math.floor(Math.random() * locais.length)];
-    const produto = produtos[Math.floor(Math.random() * produtos.length)];
-    const balao   = document.getElementById("balao-prova");
-    const texto   = document.getElementById("texto-prova");
-    if (balao && texto) {
-        texto.innerHTML = `<strong>${nome}</strong> ${local} acabou de pedir<br><span style="color:var(--gold);font-weight:700">${produto}</span>`;
-        balao.classList.add("mostrar");
-        setTimeout(() => balao.classList.remove("mostrar"), 5000);
-    }
-}
 
 // Código do cupom do Ticket Dourado. A validade de verdade (ativo/inativo)
 // é sempre checada na hora de aplicar, direto no banco — então se esse

@@ -40,9 +40,9 @@
       ? 'politica-de-privacidade.html'
       : 'src/html/politica-de-privacidade.html',
     texts: {
-      title: 'Usamos cookies 🍪',
+      title: 'Sua privacidade 🍪',
       body:
-        'Usamos cookies essenciais para o site funcionar corretamente e cookies opcionais para melhorar sua navegação e personalizar ofertas. Você pode aceitar ou rejeitar quando quiser.',
+        'Guardamos no seu navegador a sacola, o cupom e a sua escolha sobre cookies. Hoje não usamos cookies de publicidade nem ferramentas de análise de navegação.',
       accept: 'Aceitar',
       reject: 'Rejeitar',
       learnMore: 'Saiba mais',
